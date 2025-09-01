@@ -1,0 +1,162 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background-image: url("./dice bg.jpg"); /* change filename if needed */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.title {
+  margin-bottom: 1rem;
+}
+
+.logo {
+  width: 120px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.rotate {
+  transform: rotate(360deg);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 90%;
+  width: 400px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.container div {
+  margin: 10px 0;
+}
+
+.draw-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.draw-container div {
+  margin: 10px 20px;
+}
+
+.draw-container .player {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.result {
+  font-size: 1.5rem;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+button {
+  font-size: 1rem;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.play-btn {
+  background-color: #72d672;
+  color: #fff;
+}
+
+.reset-btn {
+  background-color: #e86168;
+  color: #fff;
+}
+
+.play-btn:hover,
+.reset-btn:hover {
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.player {
+  padding: 6px 12px;
+  border-radius: 5px;
+  background-color: #d4d9d4;
+  font-weight: 600;
+}
+
+.output {
+  text-align: center;
+  color: #82ff82;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+/* ✅ Scoreboard style */
+.scoreboard {
+  margin: 15px 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+  background: rgba(0,0,0,0.3);
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+.scoreboard p {
+  margin: 5px 0;
+}
+
+/* ✅ Player highlight styles */
+.player-box {
+  padding: 10px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.winner {
+  background-color: #4caf50 !important; /* green */
+  color: #fff;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .draw-container {
+    flex-direction: column;
+  }
+
+  .output {
+    font-size: 2rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
